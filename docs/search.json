@@ -1,0 +1,21 @@
+{
+  "articles": [
+    {
+      "path": "about.html",
+      "title": "About this site",
+      "description": "Some additional details about the website",
+      "author": [],
+      "contents": "\n\n\n\n",
+      "last_modified": "2026-12-04T00:49:24+00:00"
+    },
+    {
+      "path": "index.html",
+      "title": "Grace Armstrong",
+      "description": "A personal website by a student at Santa Barbara City College.\n",
+      "author": [],
+      "contents": "\nWelcome\nHi! My name is Grace Armstrong. I am a communications major at Santa Barbara City College. I am interested in journalism, public speaking, psychology, and understanding human behavior. My future goal is to pursue a career in journalism and use my voice to share meaningful stories.\nA question I care about\nI am interested in understanding how homesickness affects college students and their sense of belonging. As a college student myself, I find it important to understand how adjusting to a new environment can influence emotional well-being and the overall college experience.\nSomething I have learned with data\nIn PSY 150, I learned how to use descriptive statistics, correlation, and regression to explore relationships between variables. I also learned how to interpret graphs and understand that correlation does not necessarily mean causation.\nSee my work on GitHub\n\n\n\n",
+      "last_modified": "2026-12-04T00:53:33+00:00"
+    }
+  ],
+  "collections": []
+}
