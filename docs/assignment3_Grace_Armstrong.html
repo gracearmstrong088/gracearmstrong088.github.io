@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Grace Armstrong">
+<meta name="dcterms.date" content="2026-12-07">
+
+<title>Does Moving During Childhood Prepare Students for College?</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="assignment3_Grace_Armstrong_files/libs/clipboard/clipboard.min.js"></script>
+<script src="assignment3_Grace_Armstrong_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="assignment3_Grace_Armstrong_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="assignment3_Grace_Armstrong_files/libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="assignment3_Grace_Armstrong_files/libs/quarto-html/popper.min.js"></script>
+<script src="assignment3_Grace_Armstrong_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="assignment3_Grace_Armstrong_files/libs/quarto-html/anchor.min.js"></script>
+<link href="assignment3_Grace_Armstrong_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="assignment3_Grace_Armstrong_files/libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="assignment3_Grace_Armstrong_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="assignment3_Grace_Armstrong_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="assignment3_Grace_Armstrong_files/libs/bootstrap/bootstrap-6a8e6d95bfcd174082ff54166b04dcf7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Does Moving During Childhood Prepare Students for College?</h1>
+<p class="subtitle lead">Exploring Childhood Moves, Homesickness, and Campus Belonging</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Grace Armstrong </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 7, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span>opts_chunk<span class="sc">$</span><span class="fu">set</span>(</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">echo =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">warning =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">message =</span> <span class="cn">FALSE</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Moving away to college can be an exciting but emotionally challenging experience. Adjusting to unfamiliar surroundings, developing new friendships, and living away from family can contribute to feelings of homesickness. However, students who experienced moving during childhood may respond differently to these transitions because they have previous experience adapting to new environments.</p>
+<p>This topic is personally meaningful to me because I moved from Laguna Beach to Lodi when I was 11 and recently moved to Santa Barbara for college. These experiences made me curious about whether adjusting to new environments earlier in life prepares individuals for future transitions.</p>
+<p>My research question is: Do college students who experienced more childhood moves report lower levels of homesickness, even after accounting for campus belonging and distance from home?</p>
+<p>This question is important to psychology because it explores emotional adjustment, adaptability, and how previous life experiences may influence behavior. Understanding these relationships could help colleges better support students during their transition into college.</p>
+</section>
+<section id="hypothesis" class="level2">
+<h2 class="anchored" data-anchor-id="hypothesis">Hypothesis</h2>
+<p>I predict that college students who experienced more childhood moves will report lower levels of homesickness than students who moved less frequently, even after accounting for campus belonging and distance from home.</p>
+</section>
+<section id="variables-for-regression-model" class="level2">
+<h2 class="anchored" data-anchor-id="variables-for-regression-model">Variables for Regression Model</h2>
+<p>Outcome (Y): Homesickness Main predictor (X1): Number of Childhood Moves Control Variables (X2) : Campus Belonging Control Variable (X3) Distance From Home</p>
+</section>
+<section id="outcome-and-main-predictor" class="level2">
+<h2 class="anchored" data-anchor-id="outcome-and-main-predictor">Outcome and main predictor:</h2>
+<p>For my regression analysis, I chose homesickness as my outcome variable because I want to understand what factors are associated with students feeling homesick during college. My main predictor is the number of childhood moves because my research focuses on whether moving frequently while growing up is related to homesickness later in life. I predict that students who experienced more childhood moves will report lower levels of homesickness because repeatedly adjusting to new environments may influence how they respond to changes in college.</p>
+</section>
+<section id="control-variables" class="level2">
+<h2 class="anchored" data-anchor-id="control-variables">Control variables:</h2>
+<p>I chose campus belonging and distance from home as my control variables because both could be related to students’ experiences of homesickness. Campus belonging is important because students who feel connected to their college environment may experience less homesickness than students who struggle to feel included. Distance from home is another factor worth considering because living farther away may affect how students adjust to college. By including these variables in my regression models, I can examine whether childhood moves are still associated with homesickness after accounting for students’ sense of belonging and distance from home.</p>
+</section>
+<section id="summary-statistics-and-exploratory-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="summary-statistics-and-exploratory-analysis">Summary Statistics and Exploratory Analysis</h2>
+<p>In Assignment 2, I explored how childhood moves, campus belonging, and distance from home relate to homesickness among college students. I wanted to better understand whether students who experienced more changes in where they lived growing up were more likely to experience homesickness in college. The descriptive statistics shows that students experienced an average of 1.08 childhood moves, while the median was 0. The number of childhood moves had a range of 6, showing that some students moved considerably more than others. The average homesickness score was 2.95, with a median of 2.95 and range of 3.67. Campus belonging had a mean of 3.00 and median of 2.95. These statistics helped me understand the general experiences of students in the data set before examining the relationships between variables.</p>
+<p>The distributions from Assignment 2 also revealed important patterns. The number of childhood moves was positively skewed, with a skewness value of 1.45. This indicates that most students reported relatively few moves, while a smaller number experienced several moves during childhood. In comparison, homesickness was distributed much more symmetrically, with a skewness value of −0.15. The homesickness scores were generally centered around 2.95, suggesting that students experienced varying levels of homesickness without a strong imbalance toward either end of the scale. Campus belonging was also approximately symmetric, with a skewness value of 0. Examining these distributions helped me recognize differences in students’ experiences and understand the variation within the data’s set.</p>
+<p>The scatter plots and correlations provided additional insight into how these variables were related. One finding was the weak negative correlation between campus belonging and homesickness, which had a correlation coefficient of −0.11. This suggests that students who reported a stronger sense of belonging tended to experience slightly less homesickness. However, because the correlation was very weak, campus belonging alone did not have a strong linear relationship with homesickness. Distance from home had a correlation of 0.06 with homesickness, indicating an extremely weak positive relationship. This suggests that students who lived farther from home tended to report slightly higher homesickness scores, although the relationship was almost nonexistent. These findings were interesting because I initially expected distance from home and feelings of belonging to have weaker relationships with homesickness.</p>
+</section>
+<section id="overall-the-findings-from-assignment-2-helped-me-identify-which-variables-would-be-important-to-examine-further-in-assignment-3.-although-the-correlations-were-weak-i-believe-it-is-still-valuable-to-investigate-whether-childhood-moves-are-associated-with-homesickness-when-considering-other-factors.-for-my-regression-analysis-i-plan-to-use-homesickness-as-my-outcome-variable-and-the-number-of-childhood-moves-as-my-main-predictor.-i-also-plan-to-include-campus-belonging-and-distance-from-home-as-control-variables.-by-adding-these-variables-into-different-regression-models-i-will-be-able-to-examine-whether-the-relationship-between-childhood-moves-and-homesickness-changes-after-accounting-for-other-aspects-of-students-experiences.-this-analysis-will-help-me-better-understand-the-complexity-of-homesickness-and-whether-my-original-expectations-are-supported-by-the-data." class="level2">
+<h2 class="anchored" data-anchor-id="overall-the-findings-from-assignment-2-helped-me-identify-which-variables-would-be-important-to-examine-further-in-assignment-3.-although-the-correlations-were-weak-i-believe-it-is-still-valuable-to-investigate-whether-childhood-moves-are-associated-with-homesickness-when-considering-other-factors.-for-my-regression-analysis-i-plan-to-use-homesickness-as-my-outcome-variable-and-the-number-of-childhood-moves-as-my-main-predictor.-i-also-plan-to-include-campus-belonging-and-distance-from-home-as-control-variables.-by-adding-these-variables-into-different-regression-models-i-will-be-able-to-examine-whether-the-relationship-between-childhood-moves-and-homesickness-changes-after-accounting-for-other-aspects-of-students-experiences.-this-analysis-will-help-me-better-understand-the-complexity-of-homesickness-and-whether-my-original-expectations-are-supported-by-the-data.">Overall, the findings from Assignment 2 helped me identify which variables would be important to examine further in Assignment 3. Although the correlations were weak, I believe it is still valuable to investigate whether childhood moves are associated with homesickness when considering other factors. For my regression analysis, I plan to use homesickness as my outcome variable and the number of childhood moves as my main predictor. I also plan to include campus belonging and distance from home as control variables. By adding these variables into different regression models, I will be able to examine whether the relationship between childhood moves and homesickness changes after accounting for other aspects of students’ experiences. This analysis will help me better understand the complexity of homesickness and whether my original expectations are supported by the data.</h2>
+</section>
+<section id="data-source" class="level2">
+<h2 class="anchored" data-anchor-id="data-source">Data Source</h2>
+<p><em>The data used in this project come from a simulated data set containing 480 college student observations. The data set examines the relationship between childhood and adolescent moving experiences and homesickness among college students. It also includes information about campus belonging and distance from home, which may influence students’ emotional adjustment to college.</em></p>
+<hr>
+<hr>
+<section id="read-in-data-prepare-for-analyses" class="level3">
+<h3 class="anchored" data-anchor-id="read-in-data-prepare-for-analyses">Read in data &amp; prepare for analyses</h3>
+<hr>
+<p>Read in data</p>
+<p>Prepare data</p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>Rows: 480
+Columns: 10
+$ number_of_moves                   &lt;dbl&gt; 1, 5, 0, 0, 0, 2, 2, 5, 1, 0, 4, 3, …
+$ homesickness_score_1_5            &lt;dbl&gt; 3.131, 3.832, 3.869, 2.827, 2.927, 4…
+$ childhood_adolescent_move_history &lt;dbl&gt; 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1, …
+$ living_on_campus                  &lt;dbl&gt; 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, …
+$ distance_home_miles               &lt;dbl&gt; 229.5, 5.0, 222.8, 56.7, 162.3, 254.…
+$ loneliness                        &lt;dbl&gt; 2.70, 3.63, 2.95, 3.45, 2.70, 2.74, …
+$ campus_belonging                  &lt;dbl&gt; 3.11, 2.37, 2.15, 2.45, 2.42, 2.97, …
+$ age_years                         &lt;dbl&gt; 20, 22, 21, 18, 18, 19, 23, 22, 19, …
+$ move_history                      &lt;fct&gt; Moved, Moved, No moves, No moves, No…
+$ campus_residence                  &lt;fct&gt; On campus, off campus, On campus, On…</code></pre>
+</div>
+</div>
+<hr>
+</section>
+<section id="take-a-look-at-descriptive-statistics-using-describe" class="level3">
+<h3 class="anchored" data-anchor-id="take-a-look-at-descriptive-statistics-using-describe">Take a look at descriptive statistics using <code>describe()</code></h3>
+<ul>
+<li>Descriptive statistics are useful for describing continuous or ordinal variables</li>
+<li>Such as: Mean, median, standard deviation, mode, range, skew, kurtosis…</li>
+<li><code>describe()</code> will return an error if you include non-numeric variables</li>
+<li>The ‘mean’ of a binary variable will the portion of 1’s for variable</li>
+<li>Descriptive stats do not work with nominal/categorical variables</li>
+</ul>
+<hr>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 34%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 9%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">mean</th>
+<th style="text-align: right;">median</th>
+<th style="text-align: right;">range</th>
+<th style="text-align: right;">sd</th>
+<th style="text-align: right;">skew</th>
+<th style="text-align: right;">kurtosis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">number_of_moves</td>
+<td style="text-align: right;">1.08</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">6.00</td>
+<td style="text-align: right;">1.50</td>
+<td style="text-align: right;">1.45</td>
+<td style="text-align: right;">1.32</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">homesickness_score_1_5</td>
+<td style="text-align: right;">2.95</td>
+<td style="text-align: right;">2.95</td>
+<td style="text-align: right;">3.67</td>
+<td style="text-align: right;">0.54</td>
+<td style="text-align: right;">-0.15</td>
+<td style="text-align: right;">0.30</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">campus_belonging</td>
+<td style="text-align: right;">3.00</td>
+<td style="text-align: right;">2.97</td>
+<td style="text-align: right;">3.52</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.02</td>
+<td style="text-align: right;">-0.21</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">distance_home_miles</td>
+<td style="text-align: right;">157.21</td>
+<td style="text-align: right;">150.75</td>
+<td style="text-align: right;">425.80</td>
+<td style="text-align: right;">107.06</td>
+<td style="text-align: right;">0.33</td>
+<td style="text-align: right;">-0.70</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Campus Belonging</p>
+<p>The descriptive statistics show that campus belonging had a mean of 3.00 and a median of 2.97, indicating that students generally experienced a moderate sense of connection to their college campus. The standard deviation was 0.62, suggesting some variation in students’ feelings of belonging. The skewness of 0.02 indicates that the distribution was nearly symmetrical. These findings are important to my research because feeling connected to a college community may influence how students adjust to a new environment and experience homesickness.</p>
+<p>Distance From Home</p>
+<p>The average distance from home was 157.21 miles, with a median of 150.75 miles. The standard deviation of 107.06 miles and range of 425.80 miles indicate considerable variation in how far students lived from home. The skewness of 0.33 suggests that the distribution was slightly positively skewed. I included distance from home as a control variable because living farther away from family and familiar surroundings may influence students’ experiences of homesickness. Examining this variable allows me to better understand the relationship between childhood moves and homesickness while accounting for students’ distance from home.</p>
+<hr>
+</section>
+<section id="look-at-distributions-of-continuous-variables" class="level3">
+<h3 class="anchored" data-anchor-id="look-at-distributions-of-continuous-variables">Look at distributions of continuous variables</h3>
+<ul>
+<li>Use <code>hist_plot()</code> to look at distribution or shape of variables</li>
+<li>Works well with continuous or ordinal variables (e.g., Likert scales)</li>
+<li>You should plot distributions of ALL variables included in your analyses</li>
+</ul>
+<hr>
+<p>Plot distribution of <code>Number of Childhood Moves</code> with a histogram</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="assignment3_Grace_Armstrong_files/figure-html/unnamed-chunk-6-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The histogram shows that the number of moves is positively skewed, meaning most students reported moving very few times or not at all. Around 250 students reported zero moves, while fewer students reported moving multiple times. As the number of moves increases, the number of students decrease. The mean number of moves is 1.08, while the median is 0, which supports the positive skew. Overall, this suggests that the most students in the data set experiences relatively little moving during childhood or adolescence, while smaller group experiences several moves. Plot distribution of <code>homesickness_score_1_5.</code> with a histogram</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="assignment3_Grace_Armstrong_files/figure-html/unnamed-chunk-7-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The histogram shows that the homesickness scores are approximately normally distributed, with most students reporting moderate levels of homesickness. The mean score is approximately 3.0, while the median is 2.9, suggesting that the data are fairly symmetrical. The skewness of -0.1 indicated a very slight negative skew, but the distribution is still close to symetrical. Overall, the results suggest that most students experience moderate homesickness, while fewer students report extremely low or high levels.</p>
+<p>Plot distribution of <code>Campus Belonging Scores</code> with a histogram</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="assignment3_Grace_Armstrong_files/figure-html/unnamed-chunk-8-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The histogram shows that the campus belonging scores are approximately normally distributed, with most students reporting moderate feelings of belonging. Both the mean and median are 3, indicating that the typical student experiences a moderate sense of connection to their campus. The skewness is 0, showing that the distribution is relatively symmetrical, while the kurtosis of -0.2 suggests a slightly flatter distribution than a normal curve. Overall, students feelings of campus belonging vary, but most scores are concentrated around the middle of the scale.</p>
+<hr>
+</section>
+<section id="look-at-bivariate-associations-using-scatterplots" class="level3">
+<h3 class="anchored" data-anchor-id="look-at-bivariate-associations-using-scatterplots">Look at bivariate associations using scatterplots</h3>
+<ul>
+<li>Scatterplots are used to look at associations between two variables</li>
+<li><code>scatter_plot()</code> is best used to describe two continuous and/or ordinal variables</li>
+<li>NOTE: <code>scatter_plot()</code> prints Pearson’s <code>r</code> correlation but not significance (<code>p</code>)</li>
+</ul>
+<hr>
+<p>What is the association between <code>campus_belonging</code> and <code>homesickness</code>? ### Distribution of Distance From Home</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="assignment3_Grace_Armstrong_files/figure-html/unnamed-chunk-9-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The histogram shows that distance from home is slightly positively skewed, with a skewness of 0.33. The average distance from home was 157.21 miles, while the median was 150.75 miles. The distribution shows considerable variation, with some students living very close to home and others living more than 400 miles away. <code>homesickness</code>?</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="assignment3_Grace_Armstrong_files/figure-html/unnamed-chunk-10-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="the-scatter-plot-shows-a-weak-negative-relationship-between-campus-belonging-and-homesickness-with-a-correlation-coefficient-of--0.11.-this-suggests-that-students-who-feel-more-connected-to-their-college-campus-tend-to-experience-slightly-lower-levels-of-homesickness." class="level2">
+<h2 class="anchored" data-anchor-id="the-scatter-plot-shows-a-weak-negative-relationship-between-campus-belonging-and-homesickness-with-a-correlation-coefficient-of--0.11.-this-suggests-that-students-who-feel-more-connected-to-their-college-campus-tend-to-experience-slightly-lower-levels-of-homesickness.">The scatter plot shows a weak negative relationship between campus belonging and homesickness, with a correlation coefficient of -0.11. This suggests that students who feel more connected to their college campus tend to experience slightly lower levels of homesickness.</h2>
+<p>Explore multiple associations using correlation tables &amp; plots</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 100%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">### Childhood Moves and Homesickness</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">### Distance From Home and Homesickness</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">::: {.cell} ::: {.cell-output-display} <img src="assignment3_Grace_Armstrong_files/figure-html/unnamed-chunk-11-1.png" class="img-fluid" width="672"> ::: :::</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">``` The scatterplot shows a very weak positive relationship between distance from home and homesickness, with a correlation coefficient of 0.06. This suggests that students who live farther away from home tend to experience slightly higher levels of homesickness. However, the data points are widely scattered, and the trend line is nearly flat, indicating that distance from home has very little association with homesickness in the simulated dataset. Overall, these findings suggest that living farther away from home does not necessarily mean students will experience greater homesickness.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">### Childhood Moves and College Homesickness</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">::: {.cell} ::: {.cell-output-display} <img src="assignment3_Grace_Armstrong_files/figure-html/unnamed-chunk-12-1.png" class="img-fluid" width="672"> ::: :::</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">The scatterplot shows a weak negative relationship between the number of childhood moves and homesickness. Students who experienced more childhood moves tended to report slightly lower levels of homesickness. However, the relationship was weak and was not statistically significant in the regression analysis. Although this finding aligns with the direction of my hypothesis, it does not provide sufficient evidence that moving during childhood prepares students to experience less homesickness in college.</td>
+</tr>
+</tbody>
+</table>
+<section id="exploring-categorical-variables" class="level3">
+<h3 class="anchored" data-anchor-id="exploring-categorical-variables">Exploring Categorical Variables</h3>
+<ul>
+<li>Look at frequencies or counts of categorical variables using <code>tabyl()</code></li>
+<li>In <code>tabyl(Homesickness_data$move_history)</code> the <code>n</code> is the count or frequency</li>
+<li><code>percent</code> tells you the percent of sample for each level of factor</li>
+</ul>
+<hr>
+<p>How many respondents reported a history of<code>moving during childhood or adolescence</code> in sample?</p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code> Homesickness_data$move_history   n percent
+                       No moves 249 0.51875
+                          Moved 231 0.48125</code></pre>
+</div>
+</div>
+<p>The results show that our of 480 students, 249 (51.88%) reported no history of moving during childhood or adolescence, while 231 (48.13%) reported having moved. This shows that the sample was fairly evenly divided between students who had moved and those who had not. Although slighlty more students reported no moving history, the difference between the two groups was relatively small. What are the counts of early, intermediate, and evening risers (<code>chronotype</code>)?</p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code> Homesickness_data$campus_residence   n   percent
+                         off campus 238 0.4958333
+                          On campus 242 0.5041667</code></pre>
+</div>
+</div>
+</section>
+</section>
+<section id="the-results-show-that-out-of-480-students-242-50.42-reported-living-on-campus-while-238-49.58-reported-living-off-campus.-this-shows-that-the-students-were-almost-equally-divided-between-the-two-living-situations-with-only-four-more-students-living-on-campus.-this-fairly-even-distribution-allows-us-to-compare-homesickness-experiences-between-students-living-on-and-off-campus." class="level2">
+<h2 class="anchored" data-anchor-id="the-results-show-that-out-of-480-students-242-50.42-reported-living-on-campus-while-238-49.58-reported-living-off-campus.-this-shows-that-the-students-were-almost-equally-divided-between-the-two-living-situations-with-only-four-more-students-living-on-campus.-this-fairly-even-distribution-allows-us-to-compare-homesickness-experiences-between-students-living-on-and-off-campus.">The results show that out of 480 students, 242 (50.42%) reported living on campus, while 238 (49.58%) reported living off campus. This shows that the students were almost equally divided between the two living situations, with only four more students living on campus. This fairly even distribution allows us to compare homesickness experiences between students living on and off campus.</h2>
+<section id="plotting-counts-of-a-categorical-variable-with-2-or-more-levels-using-bar_plot" class="level3">
+<h3 class="anchored" data-anchor-id="plotting-counts-of-a-categorical-variable-with-2-or-more-levels-using-bar_plot">Plotting counts of a categorical variable with 2 or more levels using <code>bar_plot()</code></h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 100%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">How many students live on campus compared to off campus?</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">::: {.cell} ::: {.cell-output-display} <img src="assignment3_Grace_Armstrong_files/figure-html/unnamed-chunk-15-1.png" class="img-fluid" width="672"> ::: :::</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">The bar graph shows that the students were almost equally divided between living on and off campus. Of the 480 students surveyed, 242 (50.4%) lived on campus, while 238 (49.6%) lived off campus. The bars are nearly identical in height, showing that neither living situation was significantly more common in the sample. This balanced distribution in the sample. Balanced distribution provides s useful starting point for examining whether campus residence is associated with homesickness.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="looking-at-associations-between-a-continuous-var-y-and-categorical-predictor-x" class="level3">
+<h3 class="anchored" data-anchor-id="looking-at-associations-between-a-continuous-var-y-and-categorical-predictor-x">Looking at associations between a continuous var (Y) and categorical predictor (X)</h3>
+<p><code>mean_diff_barplot()</code> arguments (inputs): - <code>data</code>: The data object to use for plotting - <code>outcome</code>: The continuous variable you want to plot on the <code>Y-axis</code> - <code>group_var</code>: The categorical factor you want to plot on the <code>X-axis</code> - <code>colors</code>: The number of colors must match number of factor levels</p>
+<hr>
+<p>Does average homesickness differ between students living on campus and off campus?</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="assignment3_Grace_Armstrong_files/figure-html/unnamed-chunk-16-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The bar graph shows that students living on campus reported slightly higher levels of homesickness (M=2.92). The mean difference was only 0.06, suggesting that the campus residence has very little relationship with homesickness in this sample. Overall, students experienced similar levels of homesickness regardless of where they lived. Does average homesickness diffeer based on students history of moving?</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="assignment3_Grace_Armstrong_files/figure-html/unnamed-chunk-17-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The bar graph shows that students who moved during adolescence and students who did not move reported very similar levels of homesickness. Both groups had average homesickness scores close to 3 on a scale of 1 to 5. This suggests that having a history of moving does not appear to have a strong relationship with the homesickness amoung students surveyed.</p>
+</section>
+</section>
+<section id="regression-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="regression-analysis">Regression Analysis</h2>
+<p>I used linear regression to examine the relationship between childhood moves and homesickness. Linear regression is a statistical method that estimates how changes in one variable are associated with changes in another. My first model examined childhood moves alone, my second model included campus belonging, and my third model included both campus belonging and distance from home. This allowed me to examine the relationship between childhood moves and homesickness while accounting for other factors.</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" style="text-align: center; border-top: double; font-style: normal; font-weight: bold; padding: 0.2cm;">&nbsp;</th>
+<th colspan="3" data-quarto-table-cell-role="th" style="text-align: center; border-top: double; font-style: normal; font-weight: bold; padding: 0.2cm;">homesickness score 1 5</th>
+<th colspan="3" data-quarto-table-cell-role="th" style="text-align: center; border-top: double; font-style: normal; font-weight: bold; padding: 0.2cm;">homesickness score 1 5</th>
+<th colspan="3" data-quarto-table-cell-role="th" style="text-align: center; border-top: double; font-style: normal; font-weight: bold; padding: 0.2cm;">homesickness score 1 5</th>
+</tr>
+<tr class="even">
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">Predictors</td>
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">Estimates</td>
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">CI</td>
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">p</td>
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">Estimates</td>
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">CI</td>
+<td style="text-align: center;">p</td>
+<td style="text-align: center;">Estimates</td>
+<td style="text-align: center;">CI</td>
+<td style="text-align: center;">p</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">(Intercept)</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">2.98</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">2.92&nbsp;–&nbsp;3.04</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"><strong>&lt;0.001</strong></td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">3.27</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">3.03&nbsp;–&nbsp;3.51</td>
+<td style="text-align: center;"><strong>&lt;0.001</strong></td>
+<td style="text-align: center;">3.23</td>
+<td style="text-align: center;">2.99&nbsp;–&nbsp;3.48</td>
+<td style="text-align: center;"><strong>&lt;0.001</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">number of moves</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">-0.03</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">-0.06&nbsp;–&nbsp;0.01</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.113</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">-0.03</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">-0.06&nbsp;–&nbsp;0.01</td>
+<td style="text-align: center;">0.118</td>
+<td style="text-align: center;">-0.03</td>
+<td style="text-align: center;">-0.06&nbsp;–&nbsp;0.01</td>
+<td style="text-align: center;">0.125</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">campus belonging</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"></td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"></td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"></td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">-0.10</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">-0.18&nbsp;–&nbsp;-0.02</td>
+<td style="text-align: center;"><strong>0.014</strong></td>
+<td style="text-align: center;">-0.10</td>
+<td style="text-align: center;">-0.18&nbsp;–&nbsp;-0.03</td>
+<td style="text-align: center;"><strong>0.009</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">distance home miles</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"></td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"></td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"></td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"></td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">0.00</td>
+<td style="text-align: center;">-0.00&nbsp;–&nbsp;0.00</td>
+<td style="text-align: center;">0.118</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm; border-top: 1px solid;">Observations</td>
+<td colspan="3" style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm; border-top: 1px solid;">480</td>
+<td colspan="3" style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm; border-top: 1px solid;">480</td>
+<td colspan="3" style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm; border-top: 1px solid;">480</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm;">R<sup>2</sup> / R<sup>2</sup> adjusted</td>
+<td colspan="3" style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm;">0.005 / 0.003</td>
+<td colspan="3" style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm;">0.018 / 0.014</td>
+<td colspan="3" style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm;">0.023 / 0.017</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="interpretation-of-regression-results" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-of-regression-results">Interpretation of Regression Results</h2>
+<p>In the final regression model, each additional childhood move was associated with an estimated 0.03-point decrease in homesickness. However, this relationship was not statistically significant (p = .125).</p>
+<p>For every one-point increase in campus belonging, homesickness decreased by an estimated 0.10 points, holding the other variables constant. This relationship was statistically significant (p = .009).</p>
+<p>Distance from home was not statistically significant (p = .118).</p>
+<p>Using a statistical significance threshold of 0.05, the results aligned with the predicted direction of my hypothesis but did not provide sufficient statistical evidence to support it.</p>
+<p>The final regression model explained approximately 2.3% of the variation in homesickness, suggesting that additional factors may help explain students’ experiences of homesickness.</p>
+</section>
+<section id="discussion" class="level2">
+<h2 class="anchored" data-anchor-id="discussion">Discussion</h2>
+<p>The purpose of this study was to determine whether students who moved more frequently during childhood experienced lower levels of homesickness in college. I predicted that students with previous experiences adjusting to new environments would have an easier time transitioning into college. Although the results aligned with the direction of my hypothesis, the relationship was not statistically significant. However, campus belonging was significantly associated with lower levels of homesickness. This suggests that feeling connected to a college community may be more important than previous moving experiences. Colleges could use this information to encourage students to participate in campus activities, develop friendships, and build meaningful connections.</p>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
+<p>One limitation of this study was that the dataset was simulated rather than collected directly from college students. Therefore, the results may not accurately represent real-life experiences. Additionally, the final regression model explained only 2.29% of the variation in homesickness, suggesting that other important factors were not included. Factors such as family relationships, personality, social support, and previous experiences with independence may also influence how students adjust to college. Future research could collect responses from actual college students and include additional variables.</p>
+</section>
+<section id="conclusions" class="level2">
+<h2 class="anchored" data-anchor-id="conclusions">Conclusions</h2>
+<p>Overall, this study provided insight into the relationship between childhood moves, campus belonging, and homesickness among college students. Although the findings aligned with my prediction that more childhood moves would be associated with lower levels of homesickness, the relationship was not statistically significant. Campus belonging emerged as a significant predictor, highlighting the potential importance of developing a sense of community. As a college student who has experienced moving to new environments, I find this topic personally meaningful. Understanding what contributes to homesickness can help colleges create more supportive environments where students feel comfortable, connected, and at home.</p>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
